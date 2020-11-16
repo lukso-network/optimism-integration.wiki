@@ -1,4 +1,9 @@
-![](https://miro.medium.com/max/4412/1*cv_RR7vxY0BW89QKr7mRsA.png)
+### Docker-compose:
+
+1. Deployer: `https://github.com/ethereum-optimism/contracts-v2`
+2. Batch submitter: `/packages/batch-submitter/exec/run-batch-submitter.js` from `https://github.com/ethereum-optimism/optimism-monorepo`
+3. Geth L2: `https://github.com/ethereum-optimism/go-ethereum`
+4. Hardhat: `https://github.com/silesiacoin/hardhat`
 
 ```
 deployer_1         | {
@@ -26,9 +31,11 @@ deployer_1         | }
 ```
 
 
-**LUKSO RPC + BATCH SUBMITTER + GETH_L2 (with DEPLOYER)**
+### LUKSO RPC + BATCH SUBMITTER + GETH_L2 (with DEPLOYER)
 
 ```
 batch_submitter_1  | Connected to L1 Node at https://rpc.l14.lukso.network
 deployer_1         | Connected to L1 Node at https://rpc.l14.lukso.network
 ```
+
+![](https://miro.medium.com/max/4412/1*cv_RR7vxY0BW89QKr7mRsA.png)
