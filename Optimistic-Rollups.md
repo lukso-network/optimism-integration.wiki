@@ -1,4 +1,25 @@
-### Docker-compose:
+### Technical knowledge
+
+Cryptoeconomic Validity Game
+
+At a high level the block submission & validity game is as follows:
+
+* Aggregators post a security deposit to start producing blocks.
+* Each block contains [access_list, transactions, post_state_root].
+* All blocks are committed to a ROLLUP_CHAIN contract by a bonded aggregator on a first come first serve basis (or round robin if desired).
+* Anyone may prove a block invalid, winning a portion of the aggregator’s security deposit.
+
+To prove a block invalid you must prove one of the three following properties:
+
+```
+1. INVALID_BLOCK: The committed block is *invalid*. 
+   This is calculated with `is_valid_transition(prev_state, block, witness) => boolean`
+2. SKIPPED_VALID_BLOCK: The committed block "skipped" a valid block.
+3. INVALID_PARENT: The committed block's parent is invalid.
+```
+![](https://miro.medium.com/max/4412/1*cv_RR7vxY0BW89QKr7mRsA.png)
+
+### Docker-compose
 
 1. Deployer: `https://github.com/ethereum-optimism/contracts-v2`
 2. Batch submitter: `/packages/batch-submitter/exec/run-batch-submitter.js` from `https://github.com/ethereum-optimism/optimism-monorepo`
@@ -37,5 +58,3 @@ deployer_1         | }
 batch_submitter_1  | Connected to L1 Node at https://rpc.l14.lukso.network
 deployer_1         | Connected to L1 Node at https://rpc.l14.lukso.network
 ```
-
-![](https://miro.medium.com/max/4412/1*cv_RR7vxY0BW89QKr7mRsA.png)
