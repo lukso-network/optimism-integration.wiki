@@ -73,3 +73,5 @@ deployer_1         | }
 batch_submitter_1  | Connected to L1 Node at https://rpc.l14.lukso.network
 deployer_1         | Connected to L1 Node at https://rpc.l14.lukso.network
 ```
+
+Issues: https://github.com/silesiacoin/optimism-integration/wiki/Optimistic-Rollups:-Contracts-in-general#known-issues
