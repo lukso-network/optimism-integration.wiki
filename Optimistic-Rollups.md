@@ -19,17 +19,6 @@ To prove a block invalid you must prove one of the three following properties:
 ```
 ![](https://miro.medium.com/max/4412/1*cv_RR7vxY0BW89QKr7mRsA.png)
 
-**Sequencer**
-
-```
-INFO [11-16|07:41:49.097] Ingesting transactions from L1           count=0
-INFO [11-16|07:41:49.098] Sequencer Ingest Queue Status            syncing=false tip-height=42
-DEBUG[11-16|07:41:59.661] Served rollup_getInfo                    conn=172.21.0.5:48970 reqid=75 t=89.136µs
-DEBUG[11-16|07:41:59.698] Served eth_blockNumber                   conn=172.21.0.5:48976 reqid=76 t=37.69µs
-DEBUG[11-16|07:41:59.699] Served eth_chainId                       conn=172.21.0.5:48978 reqid=77 t=25.656µs
-DEBUG[11-16|07:42:01.466] Current full block not old enough        number=0 hash=f07849…7c07aa delay=90000
-```
-![](https://gblobscdn.gitbook.com/assets%2F-M-hcSjbY__GABD7AAN6%2Fsync%2Fb5dd473d6e5a54de14ce3fdc795ab9ce6f009cff.png?alt=media)
 
 ### Docker-compose
 
