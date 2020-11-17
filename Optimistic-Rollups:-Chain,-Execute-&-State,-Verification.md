@@ -13,7 +13,11 @@ Sources: https://github.com/silesiacoin/optimism-contracts-v2/tree/main/contract
 *  **SafetyChecker** checks whether the instruction set in the OVM instruction contract is normal and whether it exceeds the current executable range. The safety check is implemented by the isBytecodeSafe function of OVM_SafetyChecker.sol.
 
 ### Verification
-Verification is the business logic called by OVM. In Layer 1, OVM execution is only needed to determine whether a transaction is executed correctly during verification. The verification logic includes BondManager (mortgage management), StateTransitioner (state transition management) and FraudVerifier (error state verification logic). FraudVerifier logic is the core logic. The logic call relationship of the entire verification process is as follows:
+Verification is the business logic called by OVM. In Layer 1, OVM execution is only needed to determine whether a transaction is executed correctly during verification. The verification logic includes BondManager (mortgage management), StateTransitioner (state transition management) and FraudVerifier (error state verification logic). FraudVerifier logic is the core logic. 
+
+Sources: https://github.com/silesiacoin/optimism-contracts-v2/tree/main/contracts/optimistic-ethereum/OVM/verification
+
+The logic call relationship of the entire verification process is as follows:
 
 ![](https://img.chainnews.com/material/images/953488538df73ca4900f31c2d6b6777e.jpg-article)
 
