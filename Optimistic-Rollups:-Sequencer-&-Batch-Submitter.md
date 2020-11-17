@@ -16,4 +16,4 @@ DEBUG[11-16|07:42:01.466] Current full block not old enough        number=0 hash
 
 **Batch Submitter**
 
-Contains an executable batch submitter service which watches L1 and a local L2 node and submits batches to the CanonicalTransactionChain & StateCommitmentChain based on its local information.
+Contains an executable batch submitter service which watches L1 and a local L2 node and submits batches to the `CanonicalTransactionChain` & `StateCommitmentChain` based on its local information.
