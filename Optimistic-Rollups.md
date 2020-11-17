@@ -28,6 +28,10 @@ Currently, the challenge process of the world state must be completed within 7 d
 
 from `contracts/optimistic-ethereum/OVM/verification/OVM_BondManager.sol`
 
+Closer look on validators:
+
+![](https://pbs.twimg.com/media/Eb7GWfXWoAAX-33.jpg)
+
 ### Docker-compose
 
 1. Deployer: `https://github.com/ethereum-optimism/contracts-v2`
