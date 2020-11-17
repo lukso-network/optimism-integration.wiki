@@ -1,1 +1,1 @@
-Welcome to the optimism-integration wiki!
+Welcome to the optimism wiki!
