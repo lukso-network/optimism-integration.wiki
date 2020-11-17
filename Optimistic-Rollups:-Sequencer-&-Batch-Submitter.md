@@ -1,8 +1,10 @@
 ### OVM Transaction Queue
 
+![](https://gblobscdn.gitbook.com/assets%2F-M-hcSjbY__GABD7AAN6%2Fsync%2Fb5dd473d6e5a54de14ce3fdc795ab9ce6f009cff.png?alt=media)
+
 This is where the sequencer is allowed to post transactions which they recieved off chain to be applied to the rollup chain. Transactions can only be moved from the OVM Transaction Queue to the Canonical Transaction Chain if the transactions in the L1->L2 transaction queue are not older than some number of L1 blocks.
 
-**Sequencer**
+**Sequencer (Geth L2 node)**
 
 ```
 INFO [11-16|07:41:49.097] Ingesting transactions from L1           count=0
@@ -12,7 +14,6 @@ DEBUG[11-16|07:41:59.698] Served eth_blockNumber                   conn=172.21.0
 DEBUG[11-16|07:41:59.699] Served eth_chainId                       conn=172.21.0.5:48978 reqid=77 t=25.656µs
 DEBUG[11-16|07:42:01.466] Current full block not old enough        number=0 hash=f07849…7c07aa delay=90000
 ```
-![](https://gblobscdn.gitbook.com/assets%2F-M-hcSjbY__GABD7AAN6%2Fsync%2Fb5dd473d6e5a54de14ce3fdc795ab9ce6f009cff.png?alt=media)
 
 **Batch Submitter**
 
