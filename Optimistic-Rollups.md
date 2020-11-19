@@ -6,7 +6,7 @@ At a high level the block submission & validity game is as follows:
 
 * Aggregators post a security deposit to start producing blocks.
 * Each block contains [access_list, transactions, post_state_root].
-* All blocks are committed to a ROLLUP_CHAIN contract by a bonded aggregator on a first come first serve basis (or round robin if desired).
+* All blocks are committed to a ROLLUP_CHAIN contract (L1) by a bonded aggregator on a first come first serve basis (or round robin if desired).
 * Anyone may prove a block invalid, winning a portion of the aggregator’s security deposit.
 
 To prove a block invalid you must prove one of the three following properties:
