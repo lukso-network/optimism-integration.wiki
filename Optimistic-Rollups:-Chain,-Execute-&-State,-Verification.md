@@ -20,6 +20,7 @@ Sources: https://github.com/silesiacoin/optimism-contracts-v2/tree/main/contract
 The logic call relationship of the entire verification process is as follows:
 
 ![](https://img.chainnews.com/material/images/953488538df73ca4900f31c2d6b6777e.jpg-article)
+_Source: https://chainnews.com/_
 
 By calling the initializeFraudVerification function, Layer 1 starts to verify whether the status of a certain transaction is correct. StateTransitioner prepares the world state before the transaction and the intermediate state storage of the transaction execution. After the world state is ready (proveContractState/proveStorageSlot), execute the transaction and update the state by calling the run function of ExecutionManager. The updated state generates the world state through the completeTransition function of StateTransitioner. The generated world state is compared with the submitted world state. If it is inconsistent, the node that previously submitted the world state will be punished by BondManager.
 
