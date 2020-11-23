@@ -26,7 +26,22 @@ module.exports = {
 };
 ```
 
-### Known issues
+## Chronicle of the life of an optimistic rollup smart contract:
+
+1. Developer writes a Solidity contract named Fred. Hello Fred!
+2. Developer sends transaction off-chain to a bonded **aggregator** (a layer 2 block producer) which deploys the contract. 
+    - Fees are paid however the aggregator wants (account abstraction / meta transactions).
+    - There are multiple aggregators on the same chain.
+    - Developer gets an instant guarantee that the transaction will be included or else the aggregator loses their bond.
+3. Aggregator locally applies the transaction & computes the new state root.
+4. Aggregator submits an Ethereum transaction (paying gas) which contains the transaction & state root (an optimistic rollup block).
+5. If **anyone** downloads the block & finds that it is invalid, they may prove the invalidity with `verify_state_transition(prev_state, block, witness)` which:
+    - Slashes the malicious aggregator & any aggregator who built on top of the invalid block.
+    - Rewards the prover with the aggregator bond.
+6. Fred the smart contract is safe, happy & secure knowing her deployment transaction is now a part of every valid future optimistic rollup state. Plus Fred can be sent mainnet ERC20's deposited into L2!
+
+
+## Known issues
 `Transaction gas price supplied is too low. There is another transaction with same nonce in the queue. Try increasing the gas price or incrementing the nonce.` comes from `https://github.com/ethereum-optimism/contracts-v2/blob/master/bin/deploy.js` deploy script and:
 * suggestion is that there is some missing async/await;
 * solution is to implement manual nonce increaser - not sure because Hardhat (builder) or truffle uses `auto` there;
