@@ -1,37 +1,3 @@
-## Technical knowledge
-
-Cryptoeconomic Validity Game
-
-At a high level the block submission & validity game is as follows:
-
-* Aggregators post a security deposit to start producing blocks.
-* Each block contains [access_list, transactions, post_state_root].
-* All blocks are committed to a ROLLUP_CHAIN contract (L1) by a bonded aggregator on a first come first serve basis (or round robin if desired).
-* Anyone may prove a block invalid, winning a portion of the aggregator’s security deposit.
-
-To prove a block invalid you must prove one of the three following properties:
-
-```
-1. INVALID_BLOCK: The committed block is *invalid*. 
-   This is calculated with `is_valid_transition(prev_state, block, witness) => boolean`
-2. SKIPPED_VALID_BLOCK: The committed block "skipped" a valid block.
-3. INVALID_PARENT: The committed block's parent is invalid.
-```
-![](https://miro.medium.com/max/4412/1*cv_RR7vxY0BW89QKr7mRsA.png)
-
-Currently, the challenge process of the world state must be completed within 7 days after the corresponding transaction:
-
-```
-    /// The dispute period
-    uint256 public constant disputePeriodSeconds = 7 days;
-```
-
-from `contracts/optimistic-ethereum/OVM/verification/OVM_BondManager.sol`
-
-Closer look on validators:
-
-![](https://pbs.twimg.com/media/Eb7GWfXWoAAX-33.jpg)
-
 ## Docker-compose
 
 1. Deployer: `https://github.com/ethereum-optimism/contracts-v2`
