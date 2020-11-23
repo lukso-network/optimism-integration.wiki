@@ -19,7 +19,7 @@ To prove a block invalid you must prove one of the three following properties:
 3. INVALID_PARENT: The committed block's parent is invalid.
 ```
 ![](https://miro.medium.com/max/4412/1*cv_RR7vxY0BW89QKr7mRsA.png)
-_Source: https://miro.medium.com/_
+_Source: https://medium.com/_
 
 
 Currently, the challenge process of the world state must be completed within 7 days after the corresponding transaction:
