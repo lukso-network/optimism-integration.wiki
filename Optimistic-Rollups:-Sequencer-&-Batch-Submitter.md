@@ -1,7 +1,7 @@
 ### OVM Transaction Queue
 
 ![](https://gblobscdn.gitbook.com/assets%2F-M-hcSjbY__GABD7AAN6%2Fsync%2Fb5dd473d6e5a54de14ce3fdc795ab9ce6f009cff.png?alt=media)
-_Source: https://gblobscdn.gitbook.com/_
+_Source: https://docs.optimism.io/_
 
 This is where the sequencer is allowed to post transactions which they recieved off chain to be applied to the rollup chain. Transactions can only be moved from the OVM Transaction Queue to the Canonical Transaction Chain if the transactions in the L1->L2 transaction queue are not older than some number of L1 blocks.
 
