@@ -19,6 +19,8 @@ To prove a block invalid you must prove one of the three following properties:
 3. INVALID_PARENT: The committed block's parent is invalid.
 ```
 ![](https://miro.medium.com/max/4412/1*cv_RR7vxY0BW89QKr7mRsA.png)
+_Source: https://miro.medium.com/_
+
 
 Currently, the challenge process of the world state must be completed within 7 days after the corresponding transaction:
 
@@ -32,12 +34,15 @@ from `contracts/optimistic-ethereum/OVM/verification/OVM_BondManager.sol`
 Closer look on validators:
 
 ![](https://pbs.twimg.com/media/Eb7GWfXWoAAX-33.jpg)
+_Source: https://pbs.twimg.com/_
 
 ### Fraud verification
 
 OVM is the contract on L1 that is a virtual machine for L2 contracts, to verify state transitions. All L1 nodes compute calls to it, when any user proposes fraud. The "Optimistic" L2 chain has its own set of nodes, which may or may not be aggregators as well, and may or may not charge fees to include your L2 TX in a block.
 
 ![](https://miro.medium.com/max/1400/0*Zv3DvLclBtNtjg_Z.jpg)
+
+_Source: https://miro.medium.com/_
 
 In case presented above, the optimistic execution scales because L2 transactions can be replayed on L1 — but only when necessary.
 
