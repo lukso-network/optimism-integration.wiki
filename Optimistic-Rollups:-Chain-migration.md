@@ -1,6 +1,6 @@
 ![](https://docs.google.com/drawings/d/e/2PACX-1vSYhALlE2n9A-yfEszIXDoChht13JFtFobTwF6-wv5IttxqfKDaE9n82BLNSVYonOtoZLNjFS37YVxw/pub?w=479&h=412)
 
-In our opinion migration is possible but it's difficult. It will take some time to integrate (blockchain will stop for a moment or allow to produce empty blocks during migration/integration).
+In our opinion migration is possible but it's difficult. It will take some time to integrate (blockchain will stop for a moment or allow to produce empty blocks during migration/integration process).
 
 ### Environment
 
