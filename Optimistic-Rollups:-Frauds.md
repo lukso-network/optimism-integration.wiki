@@ -46,9 +46,9 @@ _Source: https://medium.com/_
 
 In case presented above, the optimistic execution scales because L2 transactions can be replayed on L1 — but only when necessary.
 
-### L1 Network
+### Fraud proof and L1
 
-From research I've figured out that OVM is written in solidity (which is trivial) . It's a smart contract that is a virtual machine for transpiled smart contracts.
+Only a single non-interactive fraud proof is needed to orphan any number of invalid optimistic rollup blocks (per side chain), making the system resilient to chain congestion. Caveat: as optimistic rollup uses fraud proofs, funds can still be stolen if the main chain is not censorship-resistant.
 
 ## Tokens
 
