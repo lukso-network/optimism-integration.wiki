@@ -1,4 +1,4 @@
-### Chain
+## Chain
 For the specific storage information of the two chains, you can view the source code: [OVM_CanonicalTransactionChain.sol](https://github.com/silesiacoin/optimism-contracts-v2/blob/main/contracts/optimistic-ethereum/OVM/chain/OVM_CanonicalTransactionChain.sol) and [OVM_StateCommitmentChain.sol](https://github.com/silesiacoin/optimism-contracts-v2/blob/main/contracts/optimistic-ethereum/OVM/chain/OVM_StateCommitmentChain.sol).
 
 ### Execute & State
