@@ -49,3 +49,7 @@ In case presented above, the optimistic execution scales because L2 transactions
 ### L1 Network
 
 From research I've figured out that OVM is written in solidity (which is trivial) . It's a smart contract that is a virtual machine for transpiled smart contracts.
+
+## Tokens
+
+Each token that wants to use this chain deploys its own token bridge contract. This is registered on the POA side who treat balance made here as POA chain deposits. When optimistic rollups are ready to join they can update token bridges with their fraud proofs. This is opt in for the projects who now can choose when to use optimistic rollups. Once we enter phase 2 an optimistic token bridge is not secure. A super majority of the Authority can still make data un-available and steal from the token bridges. In this stage we replace some of the Authorities with optimistic rollups. This means that if an Authorities makes an illegal state transition its attestation can be undone. If a super majority of Authorities migrate to optimistic rollup then we can roll back illegal state transitions.
