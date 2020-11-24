@@ -11,3 +11,5 @@ Aggregators are entities responsible for performing operations performed on the 
 ## Validators
 
 Agregator is the validator on L2 network.
+
+## Batch submitter
