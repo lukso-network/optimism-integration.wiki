@@ -13,3 +13,5 @@ Aggregators are entities responsible for performing operations performed on the 
 Agregator is the validator on L2 network.
 
 ## Batch submitter
+
+Check this page -> [HERE](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Sequencer-&-Batch-Submitter#batch-submitter)
