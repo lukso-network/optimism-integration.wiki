@@ -34,7 +34,7 @@ from `contracts/optimistic-ethereum/OVM/verification/OVM_BondManager.sol`
 Closer look on validators:
 
 ![](https://pbs.twimg.com/media/Eb7GWfXWoAAX-33.jpg)
-_Source: https://pbs.twimg.com/_
+_Source: https://gourmetcrypto.substack.com/_
 
 ### Fraud verification
 
