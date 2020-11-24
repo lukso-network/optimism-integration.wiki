@@ -14,4 +14,8 @@ Agregator is the validator on L2 network.
 
 ## Batch submitter
 
-Check this page -> [HERE](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Sequencer-&-Batch-Submitter#batch-submitter)
+Check this page -> [Batch submitter](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Sequencer-&-Batch-Submitter#batch-submitter)
+
+## Sequencer
+
+Check this page -> [Sequencer](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Sequencer-&-Batch-Submitter#sequencer-geth-l2-node)
