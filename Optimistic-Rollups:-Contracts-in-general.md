@@ -40,6 +40,9 @@ module.exports = {
     - Rewards the prover with the aggregator bond.
 6. Fred the smart contract is safe, happy & secure knowing her deployment transaction is now a part of every valid future optimistic rollup state. Plus Fred can be sent mainnet ERC20's deposited into L2!
 
+## OVM on the L1
+
+From research I've figured out that OVM is written in solidity (which is trivial) . It's a smart contract that is a virtual machine for transpiled smart contracts.
 
 ## Known issues
 `Transaction gas price supplied is too low. There is another transaction with same nonce in the queue. Try increasing the gas price or incrementing the nonce.` comes from `https://github.com/ethereum-optimism/contracts-v2/blob/master/bin/deploy.js` deploy script and:
