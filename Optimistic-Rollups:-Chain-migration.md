@@ -12,4 +12,5 @@ In our opinion migration is possible but it's difficult. It will take some time 
 ### Integration with Optimistic Rollups (L2 and OVM)
 
 - Optimistic rollup contracts must be deployed to L1 network (we must know contracts addresses);
-- Chain state migration must be done before runing Optimistic Rollup;
+- Chain state migration (Image no. 2) must be done before runing Optimistic Rollup;
+- We must allow 0-999 chain to "integrate" with Optimistic Rollup (Image no. 1);
