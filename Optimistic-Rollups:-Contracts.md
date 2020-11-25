@@ -13,6 +13,9 @@ First, all the smart contracts currently operating on Ethereum will be able to m
 
 Second, for the emergence of new smart contracts natively operating on the second, optimistic tier, you will be able to use exactly the same tools that are currently used by Ethereum smart contract developers. The whole ecosystem works the old way. No tools need to be changed. You do not need to change for anything.
 
+- OVM is written in solidity. It's a smart contract that is a virtual machine for transpiled smart contracts;
+
+
 ### Hardhat configs
 
 Repository for our Hardhat: https://github.com/silesiacoin/hardhat
