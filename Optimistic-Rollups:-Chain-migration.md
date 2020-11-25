@@ -15,6 +15,6 @@ In our opinion migration is possible but it's difficult. It will take some time 
 - Chain state migration (Image no. 2) must be done before runing Optimistic Rollup;
 - We must allow 0-999 chain to "integrate" with Optimistic Rollup (Image no. 1);
 
-### Patterns migrations
+### Patterns for Blockchain Migration
 
 https://www.researchgate.net/publication/333600904_Patterns_for_Blockchain_Migration
