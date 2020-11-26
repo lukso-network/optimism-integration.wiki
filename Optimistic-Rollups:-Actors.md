@@ -1,4 +1,4 @@
-## Agregator
+### Agregator
 
 Aggregators are entities responsible for performing operations performed on the second layer. Then they group these transactions (hence the term rollup in the name), calculate their state checksum (merkle root) and send this state to the main chain, to the smart contract - possibility of questioning the correctness of the second layer states transmitted by aggregators. Anyone can do it.
 
@@ -10,14 +10,26 @@ Aggregators are entities responsible for performing operations performed on the 
 
 - OVM addresses are the same as ETH addresses, we can use existing keys on L2;
 
-## Validator
+### Validator
 
 Agregator is the validator on L2 network.
 
-## Batch submitter
+### Batch submitter
 
 Check this page -> [Batch submitter](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Sequencer-&-Batch-Submitter#batch-submitter)
 
-## Sequencer
+### Sequencer
 
 Check this page -> [Sequencer](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Sequencer-&-Batch-Submitter#sequencer-geth-l2-node)
+
+### Execution Manager
+
+Provides a safe, sandboxed execution environment for OVM contracts to run in.
+
+### Safety Checker
+
+Contract which can check that OVM contracts will not try to escape the Execution Manager's sandbox.
+
+### Transpiler
+
+Converts EVM contracts to safe OVM contracts which will not escape the execution sandbox.
