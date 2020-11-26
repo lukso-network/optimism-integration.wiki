@@ -30,18 +30,18 @@ Check this page -> [Sequencer](https://github.com/lukso-network/optimism-integra
 
 ***
 
-### Execution Manager
+### Execution Manager (smart contract)
 
 Provides a safe, sandboxed execution environment for OVM contracts to run in.
 
 ***
 
-### Safety Checker
+### Safety Checker (smart contract)
 
 Contract which can check that OVM contracts will not try to escape the Execution Manager's sandbox.
 
 ***
 
-### Transpiler
+### Transpiler (smart contract)
 
 Converts EVM contracts to safe OVM contracts which will not escape the execution sandbox.
