@@ -58,3 +58,8 @@ From research I've figured out that OVM is written in solidity (which is trivial
 * suggestion is that there is some missing async/await;
 * solution is to implement manual nonce increaser - not sure because Hardhat (builder) or truffle uses `auto` there;
 * Also these lines https://github.com/ethereum-optimism/contracts-v2/blob/525477144ecc6fc019e0ada225b85f322c6b5fbc/src/contract-deployment/deploy.ts#L42-L47 they are not waiting the tx to be mined as ethers factory.deploy function return a "to be mined" contract if I remember correctly;
+
+### Solution
+
+Successfully deployed contracts to `l14` network using my modifications:
+https://github.com/silesiacoin/optimism-contracts-v2/tree/deployment2
