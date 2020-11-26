@@ -18,3 +18,6 @@ In our opinion migration is possible but it's difficult. It will take some time 
 ### Patterns for Blockchain Migration
 
 https://www.researchgate.net/profile/Dilum_Bandara/publication/333600904_Patterns_for_Blockchain_Migration/links/5d12dc14458515c11cf8953f/Patterns-for-Blockchain-Migration.pdf
+
+![](https://ibb.co/n1mZHxm)
+__Source: https://www.researchgate.net/__
