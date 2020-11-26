@@ -10,25 +10,37 @@ Aggregators are entities responsible for performing operations performed on the 
 
 - OVM addresses are the same as ETH addresses, we can use existing keys on L2;
 
+***
+
 ### Validator
 
 Agregator is the validator on L2 network.
+
+***
 
 ### Batch submitter
 
 Check this page -> [Batch submitter](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Sequencer-&-Batch-Submitter#batch-submitter)
 
+***
+
 ### Sequencer
 
 Check this page -> [Sequencer](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Sequencer-&-Batch-Submitter#sequencer-geth-l2-node)
+
+***
 
 ### Execution Manager
 
 Provides a safe, sandboxed execution environment for OVM contracts to run in.
 
+***
+
 ### Safety Checker
 
 Contract which can check that OVM contracts will not try to escape the Execution Manager's sandbox.
+
+***
 
 ### Transpiler
 
