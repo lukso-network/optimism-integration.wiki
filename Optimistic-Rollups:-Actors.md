@@ -42,6 +42,8 @@ Contract which can check that OVM contracts will not try to escape the Execution
 
 ***
 
-### Transpiler (smart contract)
+### Transpiler (TypeScript)
 
 Converts EVM contracts to safe OVM contracts which will not escape the execution sandbox.
+
+Code: https://github.com/ethereum-optimism/optimism-monorepo/tree/doctest/packages/rollup-dev-tools/src/tools/transpiler
