@@ -4,9 +4,6 @@ L14 deployed Optimism contracts:
 
 ```
 {
-  "AddressManager": "0xC3C339A6DeA7810751151de2a4129AA101698b23",
-  "OVM_Sequencer": "0xb2Eb7c9aB57C2187A1BB2Dec12F8B8B6d8574388",
-  "Deployer": "0xC7f81d6171b6a4409524b810c7E87786e0Ed0618",
   "Proxy__OVM_L2CrossDomainMessenger": "0xa822D0B441Fe16Dc7Fca7000C76Eb6065DB58035",
   "OVM_L2CrossDomainMessenger": "0x24ACb5b9f4DEEBE52382d8F6d475bD81A3b0858A",
   "Proxy__OVM_L1CrossDomainMessenger": "0x7d7017d278ca6c1bf0254a0942fC42ff478d69Eb",
@@ -45,6 +42,12 @@ L14 deployed Optimism contracts:
 }
 ```
 
+Accounts:
+```
+  "AddressManager": "0xC3C339A6DeA7810751151de2a4129AA101698b23",
+  "OVM_Sequencer": "0xb2Eb7c9aB57C2187A1BB2Dec12F8B8B6d8574388",
+  "Deployer": "0xC7f81d6171b6a4409524b810c7E87786e0Ed0618"
+```
 
 
 ## Tests
