@@ -18,3 +18,19 @@ DEBUG[11-16|07:42:01.466] Current full block not old enough        number=0 hash
 
 ### Batch Submitter
 Contains an executable batch submitter service which watches L1 and a local L2 node and submits batches to the `CanonicalTransactionChain` & `StateCommitmentChain` based on its local information.
+
+```
+const requiredEnvVars = {
+    SEQUENCER_PRIVATE_KEY: 'SEQUENCER_PRIVATE_KEY',
+    L1_NODE_WEB3_URL: 'L1_NODE_WEB3_URL',
+    L2_NODE_WEB3_URL: 'L2_NODE_WEB3_URL',
+    MIN_TX_SIZE: 'MIN_TX_SIZE',
+    MAX_TX_SIZE: 'MAX_TX_SIZE',
+    MAX_BATCH_SIZE: 'MAX_BATCH_SIZE',
+    POLL_INTERVAL: 'POLL_INTERVAL',
+    NUM_CONFIRMATIONS: 'NUM_CONFIRMATIONS',
+    FINALITY_CONFIRMATIONS: 'FINALITY_CONFIRMATIONS',
+    RUN_TX_BATCH_SUBMITTER: 'RUN_TX_BATCH_SUBMITTER',
+    RUN_STATE_BATCH_SUBMITTER: 'RUN_STATE_BATCH_SUBMITTER',
+};
+```
