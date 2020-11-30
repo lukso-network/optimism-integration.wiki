@@ -50,3 +50,40 @@ After `ROLLUP_VERIFIER_ENABLE=true`:
 batch_submitter_1  | 2020-11-30T13:21:05.853Z error:oe:batch-submitter:tx-chain Verifier mode enabled! Batch submitter only compatible with sequencer mode
 optimism-integration_batch_submitter_1 exited with code 1
 ```
+
+Geth L2 console output:
+```
+batch_submitter_1  | 2020-11-30T13:50:43.187Z info:oe:batch-submitter:tx-chain No txs to submit. Skipping batch submission...
+geth_l2_1          | DEBUG[11-30|13:50:51.878] Current full block not old enough        number=0 hash=cfd33d…8e5e6d delay=90000
+geth_l2_1          | DEBUG[11-30|13:50:52.774] get common ancestor                      index=6846271 count=2
+geth_l2_1          | DEBUG[11-30|13:50:52.774] Processing block                         height=6846272 hash=0xc803cb335076c33a7a12a1c03bde81ac41dc39b844fcbef21956b6accd420235
+geth_l2_1          | INFO [11-30|13:50:52.783] Ingesting transactions from L1           count=0
+geth_l2_1          | DEBUG[11-30|13:50:52.783] Processing block                         height=6846273 hash=0x0c3c1e64611183c3511ed8cf3123efd8c4efa89e5fdaaca9e47c6d5cd3e11ee3
+geth_l2_1          | INFO [11-30|13:50:52.792] Ingesting transactions from L1           count=0
+geth_l2_1          | DEBUG[11-30|13:50:58.205] Served rollup_getInfo                    conn=34.107.106.8:48194 reqid=102 t=125.018µs
+geth_l2_1          | DEBUG[11-30|13:50:58.319] Served eth_blockNumber                   conn=34.107.106.8:48208 reqid=103 t=52.541µs
+geth_l2_1          | DEBUG[11-30|13:50:58.320] Served eth_chainId                       conn=34.107.106.8:48210 reqid=104 t=22.823µs
+batch_submitter_1  | 2020-11-30T13:50:58.322Z info:oe:batch-submitter:tx-chain No txs to submit. Skipping batch submission...
+```
+
+`No txs to submit. Skipping batch submission...` output comes from this code fragment:
+
+```
+async _getBatchStartAndEnd() {
+        const startBlock = parseInt(await this.chainContract.getTotalElements(), 16) + 1;
+        const endBlock = Math.min(startBlock + this.maxBatchSize, await this.l2Provider.getBlockNumber()) + 1;
+        if (startBlock >= endBlock) {
+            if (startBlock > endBlock) {
+                this.log
+                    .error(`More chain elements in L1 (${startBlock}) than in the L2 node (${endBlock}).
+                   This shouldn't happen because we don't submit batches if the sequencer is syncing.`);
+            }
+            this.log.info(`No txs to submit. Skipping batch submission...`);
+            return;
+        }
+        return {
+            start: startBlock,
+            end: endBlock,
+        };
+    }
+```
