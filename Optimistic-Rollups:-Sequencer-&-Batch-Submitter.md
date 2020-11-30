@@ -7,6 +7,8 @@ This is where the sequencer is allowed to post transactions which they recieved 
 
 ### Sequencer (Geth L2 node)
 
+It looks like the `Sequencer` is a `Geth L2 node` while `ROLLUP_VERIFIER_ENABLE` is not set.
+
 ```
 INFO [11-16|07:41:49.097] Ingesting transactions from L1           count=0
 INFO [11-16|07:41:49.098] Sequencer Ingest Queue Status            syncing=false tip-height=42
