@@ -16,7 +16,14 @@ DEBUG[11-16|07:41:59.699] Served eth_chainId                       conn=172.21.0
 DEBUG[11-16|07:42:01.466] Current full block not old enough        number=0 hash=f07849…7c07aa delay=90000
 ```
 
-### Batch Submitter
+### Batch Submitter (node.js service)
+
+Repo:
+https://github.com/ethereum-optimism/optimism-monorepo
+
+File:
+optimism-monorepo/packages/batch-submitter/exec/run-batch-submitter.js
+
 Contains an executable batch submitter service which watches L1 and a local L2 node and submits batches to the `CanonicalTransactionChain` & `StateCommitmentChain` based on its local information.
 
 ```
