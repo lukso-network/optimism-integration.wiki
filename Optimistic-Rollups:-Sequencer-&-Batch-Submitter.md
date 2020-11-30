@@ -9,6 +9,16 @@ This is where the sequencer is allowed to post transactions which they recieved 
 
 It looks like the `Sequencer` is a `Geth L2 node` while `ROLLUP_VERIFIER_ENABLE` is not set.
 
+Log from sequencer `Ingesting transactions from L1`
+
+Handle the enqueue'd transactions. This codepath is only useful
+for the sequencer, as the verifier should only handle transactions
+from sequencer batch append and queue batch append.
+The transactions need to be played in order and there is no
+guarantee of order when it comes to the txcache iteration, so
+collect an array of pointers and then sort them by index.
+
+
 ```
 INFO [11-16|07:41:49.097] Ingesting transactions from L1           count=0
 INFO [11-16|07:41:49.098] Sequencer Ingest Queue Status            syncing=false tip-height=42
