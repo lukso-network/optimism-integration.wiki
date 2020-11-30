@@ -21,7 +21,7 @@ DEBUG[11-16|07:42:01.466] Current full block not old enough        number=0 hash
 Repo:
 https://github.com/ethereum-optimism/optimism-monorepo
 
-File:
+File path:
 optimism-monorepo/packages/batch-submitter/exec/run-batch-submitter.js
 
 Contains an executable batch submitter service which watches L1 and a local L2 node and submits batches to the `CanonicalTransactionChain` & `StateCommitmentChain` based on its local information.
