@@ -42,6 +42,8 @@ const requiredEnvVars = {
 };
 ```
 
+After `ROLLUP_VERIFIER_ENABLE=true`:
+
 ```
 batch_submitter_1  | 2020-11-30T13:21:05.853Z error:oe:batch-submitter:tx-chain Verifier mode enabled! Batch submitter only compatible with sequencer mode
 optimism-integration_batch_submitter_1 exited with code 1
