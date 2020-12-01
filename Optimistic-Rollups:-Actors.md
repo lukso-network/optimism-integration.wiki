@@ -1,6 +1,6 @@
 ### Agregator
 
-Aggregators are entities responsible for performing operations performed on the second layer. Then they group these transactions (hence the term rollup in the name), calculate their state checksum (merkle root) and send this state to the main chain, to the smart contract - possibility of questioning the correctness of the second layer states transmitted by aggregators. Anyone can do it.
+Aggregators are entities responsible for performing operations performed on the second layer. They group these transactions (hence the term rollup in the name), calculate their state checksum (merkle root) and send this state to the main chain, to the smart contract - possibility of questioning the correctness of the second layer states transmitted by aggregators. Anyone can do it.
 
 - When this state goes to a smart contract, everyone has the opportunity to challenge it and send it correctly. If such a fraud report proves correct, then this condition is not recognized and the fraudulent aggregator is penalized with a loss of funds. He had to put these funds in a smart contract beforehand to be able to aggregate transactions on the second layer.
 
