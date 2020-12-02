@@ -98,4 +98,4 @@ And the response is:
 {"jsonrpc":"2.0","error":{"code":-32016,"message":"The execution failed due to an exception.","data":"Reverted"},"id":999}
 ```
 
-I set up the `chainId` to `420` in integration tests because in the `params/config.go` there is hardcoded id ([HERE](https://github.com/ethereum-optimism/go-ethereum/commit/f9bef880d8dbacbf51576af79e93675b185849be)).
+I've setted up the `chainId` to `420` in integration tests because in the `params/config.go` there is hardcoded id ([HERE](https://github.com/ethereum-optimism/go-ethereum/commit/f9bef880d8dbacbf51576af79e93675b185849be)).
