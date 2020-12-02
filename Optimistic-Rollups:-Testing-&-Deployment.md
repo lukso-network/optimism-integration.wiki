@@ -119,7 +119,7 @@ There are internal transactions between contracts `Proxy__OVM_CanonicalTransacti
 
 Internal transaction example: https://blockscout.com/lukso/l14/tx/0xfc0c942beb0e863474f7b2b1b5523c96efdbe65f55e2765591b096150e646989/internal-transactions
 
-### Issues
+### Known issues
 
 During `integration-tests` the batch submitter output was:
 
@@ -150,5 +150,7 @@ And the response is:
 ```
 {"jsonrpc":"2.0","error":{"code":-32016,"message":"The execution failed due to an exception.","data":"Reverted"},"id":999}
 ```
+
+### Solutions
 
 I've setted up the `chainId` to `420` in integration tests because in the `params/config.go` there is hardcoded id ([HERE](https://github.com/ethereum-optimism/go-ethereum/commit/f9bef880d8dbacbf51576af79e93675b185849be)).
