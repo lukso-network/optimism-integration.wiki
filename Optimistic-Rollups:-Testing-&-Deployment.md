@@ -1,6 +1,6 @@
 ## Deployment
 
-L14 deployed Optimism contracts:
+**L14 deployed Optimism contracts list:**
 
 ```
 {
@@ -42,13 +42,43 @@ L14 deployed Optimism contracts:
 }
 ```
 
-Accounts:
+Deployed accounts list:
 ```
   "AddressManager": "0xC3C339A6DeA7810751151de2a4129AA101698b23",
   "OVM_Sequencer": "0xb2Eb7c9aB57C2187A1BB2Dec12F8B8B6d8574388",
   "Deployer": "0xC7f81d6171b6a4409524b810c7E87786e0Ed0618"
 ```
 
+### Hardhat configs
+
+Repository for our Hardhat: https://github.com/silesiacoin/hardhat
+
+Hardhat `l14-testnet` config:
+
+```
+module.exports = {
+  solidity: "0.7.3",
+  networks: {
+    hardhat: {
+      forking: {
+        url: "https://rpc.l14.lukso.network"
+      },
+    }
+  }
+};
+```
+
+### Known issues
+`Transaction gas price supplied is too low. There is another transaction with same nonce in the queue. Try increasing the gas price or incrementing the nonce.` comes from `https://github.com/ethereum-optimism/contracts-v2/blob/master/bin/deploy.js` deploy script and:
+* suggestion is that there is some missing async/await;
+* solution is to implement manual nonce increaser - not sure because Hardhat (builder) or truffle uses `auto` there;
+* Also these lines https://github.com/ethereum-optimism/contracts-v2/blob/525477144ecc6fc019e0ada225b85f322c6b5fbc/src/contract-deployment/deploy.ts#L42-L47 they are not waiting the tx to be mined as ethers factory.deploy function return a "to be mined" contract if I remember correctly;
+
+### Solutions
+
+Successfully deployed contracts to `l14` network using my modifications:
+
+https://github.com/silesiacoin/optimism-contracts-v2/tree/deployment2
 
 ## Tests
 
