@@ -70,6 +70,8 @@ Example contract call to `Proxy__OVM_CanonicalTransactionChain`: https://blocksc
 
 There are internal transactions between contracts `Proxy__OVM_CanonicalTransactionChain` and `OVM_CanonicalTransactionChain`: https://blockscout.com/lukso/l14/address/0x918bc4DA93bF4D3DA00E6e10Bd8e42d00B5d0B09/internal-transactions
 
+Internal transaction example: https://blockscout.com/lukso/l14/tx/0xfc0c942beb0e863474f7b2b1b5523c96efdbe65f55e2765591b096150e646989/internal-transactions
+
 During `integration-tests` the batch submitter output was:
 
 ```
