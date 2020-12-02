@@ -7,6 +7,8 @@ https://github.com/silesiacoin/optimism-contracts-v2/tree/main/contracts/optimis
 
 ## Deployment
 
+[READ HERE](https://github.com/lukso-network/optimism-integration/wiki/Optimistic-Rollups:-Testing-&-Deployment#deployment)
+
 ### General knowledge
 
 First, all the smart contracts currently operating on Ethereum will be able to move very easily to the second, optymastic layer. Just recompile the existing code. No changes needed. After a few seconds, we have a version of the smart contract that we can place on the second layer based on the Optimistic Rollup.
@@ -14,26 +16,6 @@ First, all the smart contracts currently operating on Ethereum will be able to m
 Second, for the emergence of new smart contracts natively operating on the second, optimistic tier, you will be able to use exactly the same tools that are currently used by Ethereum smart contract developers. The whole ecosystem works the old way. No tools need to be changed. You do not need to change for anything.
 
 - OVM is written in solidity. It's a smart contract that is a virtual machine for transpiled smart contracts;
-
-
-### Hardhat configs
-
-Repository for our Hardhat: https://github.com/silesiacoin/hardhat
-
-Hardhat `l14-testnet` config:
-
-```
-module.exports = {
-  solidity: "0.7.3",
-  networks: {
-    hardhat: {
-      forking: {
-        url: "https://rpc.l14.lukso.network"
-      },
-    }
-  }
-};
-```
 
 ## Chronicle of the life of an optimistic rollup smart contract:
 
