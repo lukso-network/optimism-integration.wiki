@@ -52,21 +52,25 @@ Accounts:
 
 ## Tests
 
+### Test scenarious
+
+✓ should send eth_sendRawEthSignTransaction (2778ms)
+✓ should sendTransaction (1743ms)
+✓ gas price should be 0 (496ms)
+✓ should estimate gas (806ms)
+✓ should get correct chainid
+✓ should get transaction (l2 metadata) (1759ms)
+✓ should get block with transactions (524ms)
+
 ### Test repositories
 
 https://github.com/ethereum-optimism/integration-tests/tree/a7ce112cef3bbeaa480761162ba22450b7cf4e7d/packages/tx-ingestion
 
 https://github.com/ethereum-optimism/integration-tests/tree/a7ce112cef3bbeaa480761162ba22450b7cf4e7d/packages/integration-tests
 
-### Test scenarious
+**Used code repository**: https://github.com/silesiacoin/optimism-integration-tests/tree/feature/l14-tests-branch
 
-- l1 tx -> batch submission queued
-
-## Transactions test
-
-Code repository: https://github.com/silesiacoin/optimism-integration-tests/tree/feature/l14-tests-branch
-
-## Outputs
+### Output
 
 Example contract call to `Proxy__OVM_CanonicalTransactionChain`: https://blockscout.com/lukso/l14/tx/0x404115463f303d6205f4c08f280eb5ae295dbfd45eb0c14190b37145e5244e6f/internal-transactions
 
