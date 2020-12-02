@@ -65,3 +65,9 @@ https://github.com/ethereum-optimism/integration-tests/tree/a7ce112cef3bbeaa4807
 ## Transactions test
 
 Example contract call to `Proxy__OVM_CanonicalTransactionChain`: https://blockscout.com/lukso/l14/tx/0x404115463f303d6205f4c08f280eb5ae295dbfd45eb0c14190b37145e5244e6f/internal-transactions
+
+During `integration-tests` the batch submitter output was:
+
+```
+batch_submitter_1  | 2020-12-02T13:50:58.519Z error:oe:batch-submitter:init Error submitting batch {"reason":"cannot estimate gas; transaction may fail or may require manual gas limit","code":"UNPREDICTABLE_GAS_LIMIT","error":{"reason":"processing response error","code":"SERVER_ERROR","body":"{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32016,\"message\":\"The execution failed due to an exception.\",\"data\":\"Reverted\"},\"id\":55}\n","error":{"code":-32016,"data":"Reverted"},"requestBody":"{\"method\":\"eth_estimateGas\",\"params\":[{\"gasPrice\":\"0x2540be400\",\"from\":\"0xb2eb7c9ab57c2187a1bb2dec12f8b8b6d8574388\",\"to\":\"0x918bc4da93bf4d3da00e6e10bd8e42d00b5d0b09\",\"data\":\"0xfacdc5da0000000000000000000000000000000000000000000000000000000005f5e0ff\"}],\"id\":55,\"jsonrpc\":\"2.0\"}","requestMethod":"POST","url":"http://34.78.227.45:8545"},"tx":{"data":"0xfacdc5da0000000000000000000000000000000000000000000000000000000005f5e0ff","to":{},"from":"0xb2Eb7c9aB57C2187A1BB2Dec12F8B8B6d8574388","gasPrice":{},"nonce":{},"gasLimit":{},"chainId":{}}}
+```
