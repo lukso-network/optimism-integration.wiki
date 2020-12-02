@@ -68,6 +68,8 @@ Code repository: https://github.com/silesiacoin/optimism-integration-tests/tree/
 
 Example contract call to `Proxy__OVM_CanonicalTransactionChain`: https://blockscout.com/lukso/l14/tx/0x404115463f303d6205f4c08f280eb5ae295dbfd45eb0c14190b37145e5244e6f/internal-transactions
 
+There are internal transactions between contracts `Proxy__OVM_CanonicalTransactionChain` and `OVM_CanonicalTransactionChain`: https://blockscout.com/lukso/l14/address/0x918bc4DA93bF4D3DA00E6e10Bd8e42d00B5d0B09/internal-transactions
+
 During `integration-tests` the batch submitter output was:
 
 ```
