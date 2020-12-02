@@ -66,11 +66,26 @@ https://github.com/ethereum-optimism/integration-tests/tree/a7ce112cef3bbeaa4807
 
 Code repository: https://github.com/silesiacoin/optimism-integration-tests/tree/feature/l14-tests-branch
 
+## Outputs
+
 Example contract call to `Proxy__OVM_CanonicalTransactionChain`: https://blockscout.com/lukso/l14/tx/0x404115463f303d6205f4c08f280eb5ae295dbfd45eb0c14190b37145e5244e6f/internal-transactions
+
+There are 5 contract calls for every test run. For example one test run is calling:
+
+- https://blockscout.com/lukso/l14/tx/0x2a87b16d94e30d0ad28ad9e4dec85bb11dd38fda4a000a2004352afcfea2a798/internal-transactions
+
+and then
+
+- https://blockscout.com/lukso/l14/tx/0x4bbbbe19457856518b166814ea22ade2dbb6e74d83d116052d3f81970b65a6c5/internal-transactions
+- https://blockscout.com/lukso/l14/tx/0x58195b2eec5dd610a11d52221da87260ca2bf1a51ad66c64bb3a52f6538461ce/internal-transactions
+- https://blockscout.com/lukso/l14/tx/0x03b7e4418abf250e9f0466e21d968b163ddfe82acbc1dfc07e708aaae857cba3/internal-transactions
+- https://blockscout.com/lukso/l14/tx/0xfc0c942beb0e863474f7b2b1b5523c96efdbe65f55e2765591b096150e646989/internal-transactions
 
 There are internal transactions between contracts `Proxy__OVM_CanonicalTransactionChain` and `OVM_CanonicalTransactionChain`: https://blockscout.com/lukso/l14/address/0x918bc4DA93bF4D3DA00E6e10Bd8e42d00B5d0B09/internal-transactions
 
 Internal transaction example: https://blockscout.com/lukso/l14/tx/0xfc0c942beb0e863474f7b2b1b5523c96efdbe65f55e2765591b096150e646989/internal-transactions
+
+### Issues
 
 During `integration-tests` the batch submitter output was:
 
