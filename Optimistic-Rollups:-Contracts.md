@@ -34,15 +34,3 @@ Second, for the emergence of new smart contracts natively operating on the secon
 ## OVM on the L1
 
 OVM is written in solidity (which is trivial) . It's a smart contract that is a virtual machine for transpiled smart contracts.
-
-## Known issues
-`Transaction gas price supplied is too low. There is another transaction with same nonce in the queue. Try increasing the gas price or incrementing the nonce.` comes from `https://github.com/ethereum-optimism/contracts-v2/blob/master/bin/deploy.js` deploy script and:
-* suggestion is that there is some missing async/await;
-* solution is to implement manual nonce increaser - not sure because Hardhat (builder) or truffle uses `auto` there;
-* Also these lines https://github.com/ethereum-optimism/contracts-v2/blob/525477144ecc6fc019e0ada225b85f322c6b5fbc/src/contract-deployment/deploy.ts#L42-L47 they are not waiting the tx to be mined as ethers factory.deploy function return a "to be mined" contract if I remember correctly;
-
-### Solution
-
-Successfully deployed contracts to `l14` network using my modifications:
-
-https://github.com/silesiacoin/optimism-contracts-v2/tree/deployment2
