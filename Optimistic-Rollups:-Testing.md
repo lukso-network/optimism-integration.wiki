@@ -61,3 +61,7 @@ https://github.com/ethereum-optimism/integration-tests/tree/a7ce112cef3bbeaa4807
 ### Test scenarious
 
 - l1 tx -> batch submission queued
+
+### Transactions test
+
+Contract calls to `Proxy__OVM_CanonicalTransactionChain`: https://blockscout.com/lukso/l14/tx/0x404115463f303d6205f4c08f280eb5ae295dbfd45eb0c14190b37145e5244e6f/internal-transactions
