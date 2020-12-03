@@ -84,13 +84,13 @@ https://github.com/silesiacoin/optimism-contracts-v2/tree/deployment2
 
 ### Test scenarious
 
-✓ should send eth_sendRawEthSignTransaction (2778ms)
-✓ should sendTransaction (1743ms)
-✓ gas price should be 0 (496ms)
-✓ should estimate gas (806ms)
-✓ should get correct chainid
-✓ should get transaction (l2 metadata) (1759ms)
-✓ should get block with transactions (524ms)
+- ✓ should send eth_sendRawEthSignTransaction (2778ms)
+- ✓ should sendTransaction (1743ms)
+- ✓ gas price should be 0 (496ms)
+- ✓ should estimate gas (806ms)
+- ✓ should get correct chainid
+- ✓ should get transaction (l2 metadata) (1759ms)
+- ✓ should get block with transactions (524ms)
 
 ### Test repositories
 
